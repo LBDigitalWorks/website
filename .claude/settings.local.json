@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"C:\\Users\\banan\\Desktop\\RSPS\\Elvarg-Reborn\\elvarg-new\")",
+      "Bash(dir \"C:\\Users\\banan\\Desktop\\RSPS\\Elvarg-Reborn\\elvarg-new\\app\")",
+      "Bash(dir \"C:\\Users\\banan\\Desktop\\RSPS\\Elvarg-Reborn\\elvarg-new\")",
+      "Bash(dir:*)",
+      "Read(//c/Users/banan/Desktop/RSPS/Elvarg-Reborn/Elvarg-Website/**)",
+      "Bash(php artisan make:model:*)",
+      "Bash(php artisan:*)",
+      "Bash(composer require:*)",
+      "Bash(findstr:*)",
+      "Read(//c/Users/banan/Desktop/RSPS/Elvarg-Reborn/**)",
+      "Bash(curl:*)",
+      "Bash(if not exist \"resources\\views\\emails\" mkdir \"resources\\views\\emails\")",
+      "Bash(if not exist \"resources\\views\\admin\\payout-recipients\" mkdir \"resources\\views\\admin\\payout-recipients\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

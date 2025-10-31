@@ -1,0 +1,169 @@
+/* ==========================================================================
+   ELVARG HIGHSCORES — LBDigitalWorks
+   ========================================================================== */
+
+/* Page width & title */
+.highscores .container { max-width: 1200px; }
+
+.highscores h2.display {
+  font-family: 'Cinzel', serif;
+  font-weight: 800;
+  letter-spacing: .5px;
+  margin: 18px 0 8px;
+  text-shadow:
+    0 2px 0 rgba(0, 0, 0, .4),
+    0 18px 40px rgba(155, 92, 255, .22);
+}
+.highscores h2 .accent { color: var(--brand); }
+
+/* Layout: two columns */
+.hs-shell {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  gap: 22px;
+  grid-template-columns: 300px 1fr;
+  padding: 0;
+}
+
+/* Sidebar */
+.hs-sidebar {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .03), rgba(255, 255, 255, .01));
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, .45),
+    inset 0 0 18px rgba(155, 92, 255, .08);
+  padding: 12px;
+}
+
+.hs-skill-list { display: grid; gap: 12px; }
+
+.hs-skill-list li {
+  align-items: center;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .015));
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow:
+    inset 0 10px 26px rgba(0, 0, 0, .35),
+    0 6px 16px rgba(0, 0, 0, .25);
+  display: flex;
+  gap: 12px;
+  padding: 14px 16px;
+  transition:
+    .18s ease transform,
+    .18s ease outline,
+    .18s ease box-shadow;
+}
+.hs-skill-list li:hover {
+  box-shadow:
+    inset 0 10px 26px rgba(0, 0, 0, .35),
+    0 10px 24px rgba(0, 0, 0, .35);
+  outline: 1px solid rgba(155, 92, 255, .35);
+  transform: translateY(-1px);
+}
+.hs-skill-list li.is-active {
+  background: linear-gradient(180deg, #9b5cff, #6f31ff);
+  border-color: transparent;
+  box-shadow:
+    0 0 28px rgba(155, 92, 255, .45),
+    inset 0 0 18px rgba(255, 255, 255, .18);
+  color: #fff;
+}
+.hs-skill-list img {
+  filter: drop-shadow(0 0 10px rgba(155, 92, 255, .45));
+  height: 22px;
+  object-fit: contain;
+  width: 22px;
+}
+
+/* Toolbar */
+.hs-toolbar { margin: 8px 0 10px; }
+
+.hs-toolbar select,
+.hs-search {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .02));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: inset 0 6px 16px rgba(0, 0, 0, .25);
+  color: var(--text);
+  padding: 10px 12px;
+}
+.hs-search { width: 220px; }
+
+/* Table card */
+.table-wrap {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .03), rgba(255, 255, 255, .01));
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, .45),
+    inset 0 0 22px rgba(155, 92, 255, .08);
+  overflow: hidden;
+}
+
+/* Table header */
+.hs-table thead th {
+  background: linear-gradient(180deg, rgba(10, 9, 16, .9), rgba(14, 13, 20, .9));
+  border-bottom: 1px solid #2a2440;
+  color: #cfc9ed;
+  font-size: .82rem;
+  letter-spacing: .6px;
+  padding: 12px 14px;
+  text-transform: uppercase;
+}
+.hs-table thead th + th { position: relative; }
+.hs-table thead th + th::before {
+  background: rgba(255, 255, 255, .06);
+  bottom: 28%;
+  content: "";
+  left: -1px;
+  position: absolute;
+  top: 28%;
+  width: 1px;
+}
+
+/* Table rows */
+.hs-table td {
+  border-bottom: 1px solid #221c35;
+  padding: 13px 14px;
+}
+.hs-table tr:hover td { background: rgba(255, 255, 255, .035); }
+
+/* Rank badge */
+.rank-badge {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .03));
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow:
+    0 0 14px rgba(255, 245, 140, .25),
+    inset 0 0 10px rgba(255, 255, 255, .12);
+  font-size: .82rem;
+  font-weight: 800;
+  padding: 6px 10px;
+}
+.rank-badge img {
+  filter: drop-shadow(0 0 6px rgba(255, 245, 140, .45));
+  height: 18px;
+  object-fit: contain;
+  width: 18px;
+}
+
+/* Pager */
+.pager .btn {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .02));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: inset 0 6px 16px rgba(0, 0, 0, .25);
+  color: var(--text);
+  padding: 10px 14px;
+}
+.pager .btn:hover {
+  background: linear-gradient(180deg, #9b5cff, #6f31ff);
+  border-color: transparent;
+  box-shadow: var(--brand-glow);
+  color: #fff;
+}
+
+/* Heading spacing */
+.hs-main h3.h3 { margin: 10px 0 12px; }
